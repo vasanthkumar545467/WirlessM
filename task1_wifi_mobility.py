@@ -58,14 +58,18 @@ def topology(args):
                          position='85,40,0')
 
     info('*** Creating access points\n')
+    # datapath='user': with the kernel datapath, Open vSwitch takes the WPA2
+    # handshake (EAPOL) frames before hostapd, so STA1 could not join an AP.
     ap1 = net.addAccessPoint('ap1', mac='00:00:00:00:01:01', ssid=SSID,
                              mode='g', channel='1', model='DI524',
                              range=35, passwd=STUDENT_ID, encrypt='wpa2',
-                             failMode='standalone', position='20,50,0')
+                             failMode='standalone', datapath='user',
+                             position='20,50,0')
     ap2 = net.addAccessPoint('ap2', mac='00:00:00:00:01:02', ssid=SSID,
                              mode='g', channel='6', model='DI524',
                              range=35, passwd=STUDENT_ID, encrypt='wpa2',
-                             failMode='standalone', position='80,50,0')
+                             failMode='standalone', datapath='user',
+                             position='80,50,0')
 
     info('*** Configuring propagation model\n')
     # model='DI524' fixes the transmit power at 14 dBm, so range=35 only sets
