@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="7COM2008 Task 3 - static website hosted on render.com">
+  <title>UH Campus Cloud Portal - 25091131</title>
+  <style>
+    body   { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #1d2733; background: #f4f6f9; }
+    header { background: #003b5c; color: #ffffff; padding: 24px 32px; }
+    header p { margin: 4px 0 0 0; color: #cfe3ef; }
+    main   { max-width: 880px; margin: 24px auto; padding: 0 16px; }
+    section { background: #ffffff; border-radius: 8px; padding: 16px 24px; margin-bottom: 16px;
+              box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    h2     { color: #003b5c; margin-top: 4px; }
+    table  { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #d5dbe3; padding: 6px 10px; text-align: left; }
+    th     { background: #e8eef4; }
+    footer { text-align: center; font-size: 0.9em; color: #5b6673; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UH Campus Cloud Portal</h1>
+    <p>7COM2008 Wireless, Mobile and Cloud Networking - Task 3 - Student 25091131</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Hello from the Cloud!</h2>
+      <p>This static web page is stored in a GitHub repository and published
+         by render.com as a <strong>Static Site</strong> (Platform as a Service).
+         It is being viewed from host <strong>H1</strong> inside a Mininet
+         emulation, through a NAT gateway that connects the emulated network
+         to the Internet.</p>
+    </section>
+
+    <section>
+      <h2>How this page reaches H1</h2>
+      <ol>
+        <li>H1 (192.168.100.1) sends the request to switch s1.</li>
+        <li>The request crosses s1, s2 and s3.</li>
+        <li>The NAT node (192.168.100.254) translates the address and forwards it to the Internet.</li>
+        <li>render.com serves this page over HTTPS from its content delivery network.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Campus services (demo)</h2>
+      <table>
+        <tr><th>Service</th><th>Model</th><th>Status</th></tr>
+        <tr><td>Course web pages</td><td>SaaS / Static site</td><td>Online</td></tr>
+        <tr><td>Lab file store</td><td>IaaS</td><td>Online</td></tr>
+        <tr><td>Student app back end</td><td>PaaS</td><td>Online</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    University of Hertfordshire - 7COM2008 coursework demonstration page.
+  </footer>
+</body>
+</html>
