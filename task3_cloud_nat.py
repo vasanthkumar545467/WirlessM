@@ -17,7 +17,7 @@ H1 then opens the static website hosted on render.com from its xterm.
   * H1 and H2 get their own resolv.conf (8.8.8.8 / 8.8.4.4) inside their
     mount namespace, so DNS works without changing the VM's settings.
 
-Run:      sudo python3 task3_cloud_nat.py [https://your-site.onrender.com]
+Run:      sudo python3 task3_cloud_nat.py [https://uh-cloud-25091131.onrender.com]
 Clean up: sudo mn -c
 """
 
@@ -30,7 +30,7 @@ from mininet.node import OVSKernelSwitch
 from mininet.cli import CLI
 from mininet.log import setLogLevel, info
 
-SITE_URL = 'https://YOUR-SITE.onrender.com'   # replace, or pass as argument
+SITE_URL = 'https://uh-cloud-25091131.onrender.com'   # Task 3 website
 RESOLV = '/tmp/mn_task3_resolv.conf'
 
 
